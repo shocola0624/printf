@@ -6,7 +6,7 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 11:10:34 by skotera           #+#    #+#             */
-/*   Updated: 2025/10/20 13:51:41 by skotera          ###   ########.fr       */
+/*   Updated: 2025/11/08 19:25:43 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,7 @@
 # define PRINTF_H
 
 # include <stdarg.h>
+# include <unistd.h>
 
 int		ft_printf(const char *s1, ...);
 
