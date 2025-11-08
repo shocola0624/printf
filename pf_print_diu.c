@@ -6,11 +6,11 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 15:41:43 by skotera           #+#    #+#             */
-/*   Updated: 2025/11/08 19:25:18 by skotera          ###   ########.fr       */
+/*   Updated: 2025/11/08 20:28:51 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../includes/printf.h"
+#include "printf.h"
 
 static int	ft_count_digit(long long n);
 static void	ft_print_nbr(long long num);
