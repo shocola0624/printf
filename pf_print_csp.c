@@ -6,7 +6,7 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 14:27:29 by skotera           #+#    #+#             */
-/*   Updated: 2025/11/08 20:50:12 by skotera          ###   ########.fr       */
+/*   Updated: 2025/11/09 12:22:51 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ int	pf_print_c(va_list ap)
 {
 	unsigned char	c;
 
-	c = va_arg(ap, unsigned char);
+	c = va_arg(ap, int);
 	return (write (1, &c, 1));
 }
 

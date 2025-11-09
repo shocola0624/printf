@@ -6,7 +6,7 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 15:41:43 by skotera           #+#    #+#             */
-/*   Updated: 2025/11/08 20:28:51 by skotera          ###   ########.fr       */
+/*   Updated: 2025/11/09 12:39:34 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,7 +36,7 @@ static void	ft_print_nbr(long long num)
 	char		c;
 
 	if (num / 10 != 0)
-		ft_print_num(num / 10);
+		ft_print_nbr(num / 10);
 	mod = num % 10;
 	if (mod < 0)
 		mod *= -1;
@@ -54,17 +54,18 @@ int	pf_print_diu(va_list ap, int is_unsigned)
 	{
 		n = va_arg(ap, int);
 		count = ft_count_digit(n);
+		if (n < 0)
+		{
+			count++;
+			write (1, "-", 1);
+		}
+		ft_print_nbr(n);
 	}
 	else
 	{
 		un = va_arg(ap, unsigned int);
 		count = ft_count_digit(un);
+		ft_print_nbr(un);
 	}
-	if (!is_unsigned && n < 0)
-	{
-		count++;
-		write (1, "-", 1);
-	}
-	ft_print_nbr(n);
 	return (count);
 }
