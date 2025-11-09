@@ -1,5 +1,5 @@
 NAME = libftprintf.a
-SRCS = printf.c pf_print_csp.c pf_print_diu.c pf_print_xXper.c
+SRCS = ft_printf.c pf_print_csp.c pf_print_diu.c pf_print_xXper.c
 OBJS = $(SRCS:.c=.o)
 LIBDIR = libft/
 LIBFT = libft/libft.a

@@ -6,11 +6,11 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 11:32:23 by skotera           #+#    #+#             */
-/*   Updated: 2025/11/09 11:56:25 by skotera          ###   ########.fr       */
+/*   Updated: 2025/11/09 14:56:44 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "printf.h"
+#include "ft_printf.h"
 
 static int	check_type(va_list ap, const char c);
 

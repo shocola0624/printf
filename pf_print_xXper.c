@@ -6,11 +6,11 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/08 20:28:03 by skotera           #+#    #+#             */
-/*   Updated: 2025/11/09 12:31:56 by skotera          ###   ########.fr       */
+/*   Updated: 2025/11/09 14:56:39 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "printf.h"
+#include "ft_printf.h"
 
 int	pf_print_x(va_list ap, char a)
 {

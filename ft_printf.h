@@ -6,12 +6,12 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 11:10:34 by skotera           #+#    #+#             */
-/*   Updated: 2025/11/09 12:07:53 by skotera          ###   ########.fr       */
+/*   Updated: 2025/11/09 14:56:57 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#ifndef PRINTF_H
-# define PRINTF_H
+#ifndef FT_PRINTF_H
+# define FT_PRINTF_H
 
 # include <stdarg.h>
 # include <unistd.h>
