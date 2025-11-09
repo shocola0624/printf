@@ -6,7 +6,7 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/08 20:28:03 by skotera           #+#    #+#             */
-/*   Updated: 2025/11/08 20:59:07 by skotera          ###   ########.fr       */
+/*   Updated: 2025/11/09 12:07:30 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,4 +42,10 @@ int	ft_print_hex(unsigned long long n, char a)
 	write (1, &c, 1);
 	digit++;
 	return (digit);
+}
+
+int	pf_print_per(void)
+{
+	write (1, "%%", 1);
+	return (1);
 }

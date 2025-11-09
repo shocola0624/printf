@@ -6,7 +6,7 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 11:32:23 by skotera           #+#    #+#             */
-/*   Updated: 2025/11/08 20:59:35 by skotera          ###   ########.fr       */
+/*   Updated: 2025/11/09 11:56:25 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,6 +32,7 @@ int	ft_printf(const char *s1, ...)
 		}
 		s1++;
 	}
+	va_end(ap);
 	return (count);
 }
 
